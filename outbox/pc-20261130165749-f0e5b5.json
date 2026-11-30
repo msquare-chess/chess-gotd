@@ -1,1 +1,1 @@
-{"id": "pc-20261130165749-f0e5b5", "stage": "sending", "started": "2026-11-30T11:27:49Z", "updated": "2026-11-30T11:27:53Z", "steps": {}}
+{"id": "pc-20261130165749-f0e5b5", "stage": "done", "started": "2026-11-30T11:27:49Z", "updated": "2026-11-30T11:28:00Z", "steps": {"push": {"ok": true, "detail": "projects/chess-app-375e2/messages/818801374590314375", "bytes": 1504, "extras": 1}, "feed": {"ok": true, "detail": "63da019e7f3c"}, "history": {"ok": true, "detail": "history 2026 saved on GitHub"}}, "result": {"sid": "2026-11-30-02", "title": "Glucksberg vs Najdorf"}}
