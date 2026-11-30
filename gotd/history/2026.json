@@ -1,8 +1,8 @@
 {
  "v": 1,
  "year": "2026",
- "generated": "2026-11-30T11:14:54Z",
- "count": 55,
+ "generated": "2026-11-30T11:20:59Z",
+ "count": 56,
  "sends": [
   {
    "row": "2026-10-15-01",
@@ -1452,6 +1452,32 @@
     "kmu": "f5g7",
     "pl": "5",
     "q": "Mate in 3"
+   }
+  },
+  {
+   "row": "2026-11-30-01",
+   "kind": "new",
+   "sent_at": "2026-11-30T16:50:54",
+   "push": "sent",
+   "feed": "published",
+   "item": {
+    "key": "7c5d1644e0b607b5",
+    "sid": "2026-11-30-01",
+    "kind": "new",
+    "title": "Nimzowitsch vs Tarrasch",
+    "w": "Aron Nimzowitsch",
+    "b": "Siegbert Tarrasch",
+    "event": "St Petersburg",
+    "year": "1914",
+    "res": "0-1",
+    "eco": "D40",
+    "opening": "Queen's Gambit Declined: Semi-Tarrasch",
+    "tags": "famous-games",
+    "story": "Tarrasch starts the final attack on move 26 and mates 6 moves later.",
+    "moves": "d2d4 d7d5 g1f3 c7c5 c2c4 e7e6 e2e3 g8f6 f1d3 b8c6 e1g1 f8d6 b2b3 e8g8 c1b2 b7b6 b1d2 c8b7 a1c1 d8e7 c4d5 e6d5 f3h4 g7g6 h4f3 a8d8 d4c5 b6c5 d3b5 f6e4 b5c6 b7c6 d1c2 e4d2 f3d2 d5d4 e3d4 d6h2 g1h2 e7h4 h2g1 c6g2 f2f3 f8e8 d2e4 h4h1 g1f2 g2f1 d4d5 f7f5 c2c3 h1g2 f2e3 e8e4 f3e4 f5f4 e3f4 d8f8 f4e5 g2h2 e5e6 f8e8 e6d7 f1b5",
+    "tagn": "famous-games=Famous games",
+    "km": "37",
+    "kmu": "d6h2"
    }
   }
  ]
