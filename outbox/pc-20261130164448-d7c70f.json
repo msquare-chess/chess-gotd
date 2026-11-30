@@ -1,1 +1,1 @@
-{"id": "pc-20261130164448-d7c70f", "stage": "checking", "started": "2026-11-30T11:14:50Z", "updated": "2026-11-30T11:14:50Z", "steps": {}}
+{"id": "pc-20261130164448-d7c70f", "stage": "done", "started": "2026-11-30T11:14:50Z", "updated": "2026-11-30T11:14:59Z", "steps": {"history": {"ok": true, "detail": "history 2026 saved on GitHub"}, "feed": {"ok": true, "detail": "86640ccc5f90"}, "meta": {"ok": true, "detail": "bfa2f502882d"}}, "result": {"sid": "", "title": "18 deleted", "deleted": 18, "backup": "backup/2026-11-30_111452.json"}}
